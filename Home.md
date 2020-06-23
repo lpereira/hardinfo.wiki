@@ -55,7 +55,7 @@ To set a variable, use cmake's -D parameter. For example:
 
 `	build $ cmake .. -DCMAKE_BUILD_TYPE=Debug `
 
-There are **packages for Debian** based distros, olders versions can be obtained from [VeGNUli dekstop repository](https://software.opensuse.org//download.html?project=home%3Avegnuli%3Adesktops&package=hardinfo), newer ones are available at [Debian official repositories](https://packages.debian.org/search?searchon=names&keywords=hardinfo)
+There are **packages for Debian** based distros, newer ones are available at [Debian official repositories](https://packages.debian.org/search?searchon=names&keywords=hardinfo), backported for olders Debian can be obtained from [VeGNUli dekstop repository](https://software.opensuse.org//download.html?project=home%3Avegnuli%3Adesktops&package=hardinfo), 
 
 FEATURES AND USAGE
 ==================
