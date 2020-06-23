@@ -16,21 +16,62 @@ Status
 ------
 
 Capabilities: HardInfo currently detects most software and hardware detected by the OS.
-Features: The remote sync was disabled due to server loss.
-Development: Currently done by contributors, a new dedicated maintainer is needed.
+Features: Able to send report of detection to remote server so shared with us and others.
+Development: Currently done by contributors, a dedicated maintainer is welcome.
 
 DEPENDENCIES
 ------------
 
 Required:
-- GTK+ 2.10 (or newer)
-- GLib 2.10 (or newer)
+- Cmake 3.1 (or newer)
+- GTK+ 2.20 (or newer)
+- GLib 2.24 (or newer)
+- GLib JSON (for benchmarks)
 - Zlib (for zlib benchmark)
 
 Optional (for synchronization/remote):
-- Libsoup 2.24 (or newer)
+- Libsoup 2.42 (or newer)
 
-## Hardware detection tips:
+INSTALLATION
+------------
+
+Hardinfo must be build after usage, Create a build directory and build from there:
+
+``` bash
+	hardinfo $ mkdir build
+	hardinfo $ cd build
+	build $ cmake ..
+	build $ make
+```
+
+There are some variables that can be changed:
+
+ * `CMAKE_BUILD_TYPE`: Can either be ``Release`` or ``Debug``.
+   * `[Default: Release]` ``Debug`` prints messages to console and is not recommended for general use.
+ * `CMAKE_INSTALL_PREFIX`: Sets the installation prefix.
+   * `[Default: /usr/local]`: Distributions usually change this to `/usr`.
+
+To set a variable, use cmake's -D parameter. For example:
+
+`	build $ cmake .. -DCMAKE_BUILD_TYPE=Debug `
+
+There are **packages for Debian** based distros, olders versions can be obtained from [VeGNUli dekstop repository](https://software.opensuse.org//download.html?project=home%3Avegnuli%3Adesktops&package=hardinfo), newer ones are available at [Debian official repositories](https://packages.debian.org/search?searchon=names&keywords=hardinfo)
+
+FEATURES AND USAGE
+==================
+
+Hardinfo are a GUI tool, but can be invoked by `hardinfo` command.
+
+Features include:
+- Report generation (in either HTML or plain text)
+- Benchmark result synchronization
+- Ability to explore the information on remote computers
+
+Just after install go to Menu->System and there is "System information and benchmarks" entry, click on them to see the main screen and test modules.
+
+A manpage are available by typing and excecuting `man hardinfo`
+
+### Hardware detection tips:
 
 Most hardware is detected automatically by HardInfo, however, some hardware 
 needs manual set up. They are:
