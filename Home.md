@@ -19,6 +19,8 @@ Capabilities: HardInfo currently detects most software and hardware detected by 
 Features: Able to send report of detection to remote server so shared with us and others.
 Development: Currently done by contributors, a dedicated maintainer is welcome.
 
+Server code is available in the "server" branch: https://github.com/lpereira/hardinfo/tree/server
+
 DEPENDENCIES
 ------------
 
