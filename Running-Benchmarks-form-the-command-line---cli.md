@@ -9,3 +9,5 @@ hardinfo -ab 'CPU Fibonacci'
 
 hardinfo -ab 'CPU N-Queens'
 
+hardinfo -ab 'GPU Drawing'
+
